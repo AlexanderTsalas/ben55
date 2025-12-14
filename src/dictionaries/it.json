@@ -1,0 +1,218 @@
+{
+    "navigation": {
+        "doctor": "Il Dottore",
+        "services": "Servizi",
+        "articles": "Articoli",
+        "faq": "FAQ"
+    },
+    "header": {
+        "brandName": "Dr. Benetatos",
+        "brandSubtitle": "Chirurgia Plastica"
+    },
+    "hero": {
+        "titleMain": "La Scienza dell'Armonia",
+        "titleSub": "Chirurgia Plastica & Estetica",
+        "description": "Il Dr. Konstantinos Benetatos combina precisione medica e occhio artistico, offrendo risultati che esaltano la tua bellezza naturale.",
+        "ctaResults": "Risultati dei Trattamenti",
+        "ctaContact": "Contatto"
+    },
+    "services": {
+        "badge": "La Nostra Esperienza",
+        "titleMain": "Cura Completa",
+        "titleSub": "Su Misura per Te",
+        "description": "Dai trattamenti non invasivi alle procedure chirurgiche complesse, offriamo uno spettro completo di servizi estetici e ricostruttivi.",
+        "cta": "Scopri di Più",
+        "categories": {
+            "face": {
+                "title": "Viso",
+                "description": "Ringiovanisci il tuo aspetto con procedure facciali avanzate.",
+                "items": [
+                    "Lifting",
+                    "Blefaroplastica",
+                    "Rinoplastica",
+                    "Otoplastica",
+                    "Iniettabili (Botox, Ialuronico)"
+                ]
+            },
+            "breast": {
+                "title": "Seno",
+                "description": "Migliora volume e forma con chirurgia mammaria su misura.",
+                "items": [
+                    "Aumento",
+                    "Riduzione",
+                    "Lifting",
+                    "Ricostruzione"
+                ]
+            },
+            "body": {
+                "title": "Corpo",
+                "description": "Scolpisci e affina la tua silhouette.",
+                "items": [
+                    "Liposuzione",
+                    "Addominoplastica",
+                    "Lifting Braccia",
+                    "Mommy Makeover"
+                ]
+            },
+            "skin": {
+                "title": "Pelle",
+                "description": "Trattamenti laser avanzati e cura della pelle.",
+                "items": [
+                    "Resurfacing Laser",
+                    "Rimozione Nei",
+                    "Revisione Cicatrici",
+                    "Trattamenti Anti-età"
+                ]
+            },
+            "men": {
+                "title": "Uomo",
+                "description": "Procedure specializzate su misura per gli uomini.",
+                "items": [
+                    "Ginecomastia",
+                    "Ringiovanimento Viso",
+                    "Rimodellamento Corpo"
+                ]
+            },
+            "combined": {
+                "title": "Procedure Combinate",
+                "description": "Risultati completi con trattamenti combinati.",
+                "items": [
+                    "Mommy Makeover",
+                    "Facial Makeover",
+                    "Post Perdita di Peso"
+                ]
+            }
+        }
+    },
+    "contactSection": {
+        "title": "Contattaci",
+        "subtitle": "Inizia il Tuo Viaggio",
+        "description": "Pianifica una consulenza con il Dr. Benetatos per discutere dei tuoi obiettivi.",
+        "info": {
+            "addressLabel": "Indirizzo",
+            "phoneLabel": "Telefono",
+            "emailLabel": "Email",
+            "addressValue": "Viale Kifisias 123, Atene",
+            "phoneValue": "+30 210 1234567",
+            "emailValue": "info@benetatos.gr"
+        },
+        "form": {
+            "nameLabel": "Nome Completo",
+            "emailLabel": "Email",
+            "phoneLabel": "Telefono",
+            "messageLabel": "Messaggio",
+            "submitButton": "Invia",
+            "successMessage": "Messaggio inviato con successo!",
+            "errorMessage": "Qualcosa è andato storto."
+        }
+    },
+    "specializedServices": {
+        "title": "Servizi Specializzati",
+        "description": "Trattamenti unici che richiedono alta specializzazione ed esperienza.",
+        "items": [
+            {
+                "title": "Lifting Facciale Deep Plane",
+                "description": "La tecnica più moderna per risultati naturali e duraturi."
+            },
+            {
+                "title": "Innesto di Grasso Autologo",
+                "description": "Ripristino naturale del volume e della luminosità per viso e corpo."
+            },
+            {
+                "title": "Rinoplastica di Revisione",
+                "description": "Correzione di interventi precedenti con precisione e dettaglio."
+            }
+        ]
+    },
+    "doctorBio": {
+        "title": "Dr. Konstantinos Benetatos",
+        "subtitle": "Chirurgo Plastico",
+        "description": "Con anni di esperienza nei principali centri europei, il Dr. Benetatos ha dedicato la sua carriera alla perfezione nella chirurgia plastica. La sua filosofia si basa su un approccio personalizzato e sul raggiungimento di risultati naturali che rafforzano la fiducia.",
+        "cta": "Leggi di Più"
+    },
+    "distinctions": {
+        "title": "Riconoscimenti & Certificazioni",
+        "items": [
+            "HESPRAS",
+            "ISAPS",
+            "ASPS",
+            "EBOPRAS"
+        ]
+    },
+    "testimonials": {
+        "title": "Storie dei Pazienti",
+        "items": [
+            {
+                "name": "Maria K.",
+                "text": "Il risultato ha superato ogni mia aspettativa. Il dottore è stato al mio fianco in ogni momento.",
+                "rating": 5
+            },
+            {
+                "name": "Elena P.",
+                "text": "Eccellente professionista e persona. Mi sento più bella che mai.",
+                "rating": 5
+            },
+            {
+                "name": "Giorgio S.",
+                "text": "La mia esperienza in clinica è stata impeccabile. Il personale è stato molto gentile.",
+                "rating": 5
+            },
+            {
+                "name": "Anna D.",
+                "text": "Risultato naturale e recupero rapido. Grazie mille!",
+                "rating": 5
+            },
+            {
+                "name": "Sofia M.",
+                "text": "Mi sono fidata del Dr. Benetatos e ho avuto assolutamente ragione.",
+                "rating": 5
+            },
+            {
+                "name": "Cristina L.",
+                "text": "Alto livello di servizi e cura.",
+                "rating": 5
+            }
+        ]
+    },
+    "footer": {
+        "brandDescription": "Sperimenta chirurgia estetica e ricostruttiva di classe mondiale in una struttura all'avanguardia progettata per il tuo comfort e la tua privacy.",
+        "colTreatments": "Trattamenti",
+        "colClinic": "La Clinica",
+        "colContact": "Contatti",
+        "copyright": "Benetatos Plastic Surgery. Tutti i diritti riservati.",
+        "privacy": "Privacy Policy",
+        "terms": "Termini di Servizio",
+        "links": {
+            "treatments": [
+                {
+                    "name": "Lifting Facciale"
+                },
+                {
+                    "name": "Aumento Seno"
+                },
+                {
+                    "name": "Liposuzione"
+                },
+                {
+                    "name": "Rinoplastica"
+                }
+            ],
+            "clinic": [
+                {
+                    "name": "Chi è il Dr. Benetatos"
+                },
+                {
+                    "name": "La Nostra Struttura"
+                },
+                {
+                    "name": "Recensioni Pazienti"
+                },
+                {
+                    "name": "Contattaci"
+                }
+            ]
+        },
+        "address": "123 Viale Medico",
+        "city": "Atene, Grecia 11528"
+    }
+}

@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0ABAB5;
+  /* Tiffany Blue */
+  --color-primary-light: #66DddD;
+  --color-primary-dark: #008080;
+  /* Teal for text/contrast */
+
+  --color-secondary: #F0FDFD;
+  /* Light Aqua Mist */
+  --color-secondary-dark: #E0F2F1;
+
+  --color-neutral-50: #FFFFFF;
+  --color-neutral-100: #F8FAFC;
+  --color-neutral-900: #0F172A;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Times New Roman", Times, serif;
+}
+
+/* Custom Utilities if needed */
+@utility container-custom {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0F172A;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #ffffff;
+    /* Force light mode for now as per "White and Tiffany" request */
+    --foreground: #0F172A;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}

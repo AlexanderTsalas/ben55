@@ -1,0 +1,218 @@
+{
+    "navigation": {
+        "doctor": "Le Docteur",
+        "services": "Services",
+        "articles": "Articles",
+        "faq": "FAQ"
+    },
+    "header": {
+        "brandName": "Dr. Benetatos",
+        "brandSubtitle": "Chirurgie Plastique"
+    },
+    "hero": {
+        "titleMain": "La Science de l'Harmonie",
+        "titleSub": "Chirurgie Plastique & Esthétique",
+        "description": "Le Dr Konstantinos Benetatos allie précision médicale et regard artistique, offrant des résultats qui subliment votre beauté naturelle.",
+        "ctaResults": "Résultats des Traitements",
+        "ctaContact": "Contact"
+    },
+    "services": {
+        "badge": "Notre Expertise",
+        "titleMain": "Soins Complets",
+        "titleSub": "Adaptés à Vous",
+        "description": "Des traitements non invasifs aux procédures chirurgicales complexes, nous offrons une gamme complète de services esthétiques et reconstructifs.",
+        "cta": "En Savoir Plus",
+        "categories": {
+            "face": {
+                "title": "Visage",
+                "description": "Rajeunissez votre apparence avec des procédures faciales avancées.",
+                "items": [
+                    "Lifting",
+                    "Blépharoplastie",
+                    "Rhinoplastie",
+                    "Otoplastie",
+                    "Injectables (Botox, Acide Hyaluronique)"
+                ]
+            },
+            "breast": {
+                "title": "Seins",
+                "description": "Améliorez le volume et la forme avec une chirurgie mammaire sur mesure.",
+                "items": [
+                    "Augmentation",
+                    "Réduction",
+                    "Lifting",
+                    "Reconstruction"
+                ]
+            },
+            "body": {
+                "title": "Corps",
+                "description": "Sculptez et affinez votre silhouette.",
+                "items": [
+                    "Liposuccion",
+                    "Abdominoplastie",
+                    "Lifting des Bras",
+                    "Mommy Makeover"
+                ]
+            },
+            "skin": {
+                "title": "Peau",
+                "description": "Traitements laser avancés et soins de la peau.",
+                "items": [
+                    "Resurfaçage Laser",
+                    "Élimination des grains de beauté",
+                    "Révision des cicatrices",
+                    "Traitements anti-âge"
+                ]
+            },
+            "men": {
+                "title": "Hommes",
+                "description": "Procédures spécialisées adaptées aux hommes.",
+                "items": [
+                    "Gynécomastie",
+                    "Rajeunissement du visage",
+                    "Remodelage corporel"
+                ]
+            },
+            "combined": {
+                "title": "Procédures Combinées",
+                "description": "Résultats complets avec des traitements combinés.",
+                "items": [
+                    "Mommy Makeover",
+                    "Facial Makeover",
+                    "Après Perte de Poids"
+                ]
+            }
+        }
+    },
+    "contactSection": {
+        "title": "Contactez-nous",
+        "subtitle": "Commencez Votre Voyage",
+        "description": "Planifiez une consultation avec le Dr Benetatos pour discuter de vos objectifs.",
+        "info": {
+            "addressLabel": "Adresse",
+            "phoneLabel": "Téléphone",
+            "emailLabel": "Email",
+            "addressValue": "123 Avenue Kifisias, Athènes",
+            "phoneValue": "+30 210 1234567",
+            "emailValue": "info@benetatos.gr"
+        },
+        "form": {
+            "nameLabel": "Nom Complet",
+            "emailLabel": "Email",
+            "phoneLabel": "Téléphone",
+            "messageLabel": "Message",
+            "submitButton": "Envoyer",
+            "successMessage": "Message envoyé avec succès!",
+            "errorMessage": "Une erreur s'est produite."
+        }
+    },
+    "specializedServices": {
+        "title": "Services Spécialisés",
+        "description": "Traitements uniques nécessitant une haute spécialisation et expérience.",
+        "items": [
+            {
+                "title": "Lifting Facial Deep Plane",
+                "description": "La technique la plus moderne pour des résultats naturels et durables."
+            },
+            {
+                "title": "Greffe de Graisse Autologue",
+                "description": "Restauration naturelle du volume et de l'éclat pour le visage et le corps."
+            },
+            {
+                "title": "Rhinoplastie Secondaire",
+                "description": "Correction des chirurgies précédentes avec précision et détail."
+            }
+        ]
+    },
+    "doctorBio": {
+        "title": "Dr. Konstantinos Benetatos",
+        "subtitle": "Chirurgien Plasticien",
+        "description": "Avec des années d'expérience dans les principaux centres européens, le Dr Benetatos a consacré sa carrière à la perfection en chirurgie plastique. Sa philosophie repose sur une approche personnalisée et l'obtention de résultats naturels qui renforcent la confiance.",
+        "cta": "Lire la suite"
+    },
+    "distinctions": {
+        "title": "Distinctions & Certifications",
+        "items": [
+            "HESPRAS",
+            "ISAPS",
+            "ASPS",
+            "EBOPRAS"
+        ]
+    },
+    "testimonials": {
+        "title": "Témoignages de Patients",
+        "items": [
+            {
+                "name": "Maria K.",
+                "text": "Le résultat a dépassé toutes mes attentes. Le médecin était à mes côtés à chaque étape.",
+                "rating": 5
+            },
+            {
+                "name": "Hélène P.",
+                "text": "Excellent professionnel et personne. Je me sens plus belle que jamais.",
+                "rating": 5
+            },
+            {
+                "name": "Georges S.",
+                "text": "Mon expérience à la clinique a été impeccable. Le personnel était très poli.",
+                "rating": 5
+            },
+            {
+                "name": "Anna D.",
+                "text": "Résultat naturel et récupération rapide. Merci beaucoup !",
+                "rating": 5
+            },
+            {
+                "name": "Sophie M.",
+                "text": "J'ai fait confiance au Dr Benetatos et j'ai eu tout à fait raison.",
+                "rating": 5
+            },
+            {
+                "name": "Christine L.",
+                "text": "Haut niveau de services et de soins.",
+                "rating": 5
+            }
+        ]
+    },
+    "footer": {
+        "brandDescription": "Découvrez une chirurgie esthétique et reconstructive de classe mondiale dans un établissement ultramoderne conçu pour votre confort et votre intimité.",
+        "colTreatments": "Traitements",
+        "colClinic": "La Clinique",
+        "colContact": "Contact",
+        "copyright": "Benetatos Plastic Surgery. Tous droits réservés.",
+        "privacy": "Politique de Confidentialité",
+        "terms": "Conditions d'Utilisation",
+        "links": {
+            "treatments": [
+                {
+                    "name": "Lifting Facial"
+                },
+                {
+                    "name": "Augmentation Mammaire"
+                },
+                {
+                    "name": "Liposuccion"
+                },
+                {
+                    "name": "Rhinoplastie"
+                }
+            ],
+            "clinic": [
+                {
+                    "name": "À propos du Dr. Benetatos"
+                },
+                {
+                    "name": "Nos Installations"
+                },
+                {
+                    "name": "Avis des Patients"
+                },
+                {
+                    "name": "Nous Contacter"
+                }
+            ]
+        },
+        "address": "123 Avenue Médicale",
+        "city": "Athènes, Grèce 11528"
+    }
+}

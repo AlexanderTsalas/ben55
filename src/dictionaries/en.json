@@ -1,0 +1,243 @@
+{
+    "navigation": {
+        "doctor": "The Doctor",
+        "services": "Services",
+        "articles": "Articles",
+        "faq": "FAQ"
+    },
+    "header": {
+        "brandName": "Dr. Benetatos",
+        "brandSubtitle": "Plastic Surgery"
+    },
+    "hero": {
+        "titleMain": "The Science of Harmony",
+        "titleSub": "Plastic Surgery & Aesthetics",
+        "description": "Dr. Konstantinos Benetatos combines medical precision with an artistic eye, offering results that enhance your natural beauty.",
+        "ctaResults": "Treatment Results",
+        "ctaContact": "Contact"
+    },
+    "services": {
+        "badge": "Our Expertise",
+        "titleMain": "Comprehensive Care",
+        "titleSub": "Tailored to You",
+        "description": "From non-invasive treatments to complex surgical procedures, we offer a full spectrum of aesthetic and reconstructive services.",
+        "cta": "Learn More",
+        "categories": {
+            "face": {
+                "title": "Face",
+                "description": "Rejuvenate your appearance with advanced facial procedures.",
+                "items": [
+                    "Facelift",
+                    "Blepharoplasty",
+                    "Rhinoplasty",
+                    "Otoplasty",
+                    "Injectables (Botox, Hyaluronic)"
+                ]
+            },
+            "breast": {
+                "title": "Breast",
+                "description": "Enhance volume and shape with tailored breast surgery.",
+                "items": [
+                    "Augmentation",
+                    "Reduction",
+                    "Lift",
+                    "Reconstruction"
+                ]
+            },
+            "body": {
+                "title": "Body",
+                "description": "Sculpt and refine your silhouette.",
+                "items": [
+                    "Liposuction",
+                    "Abdominoplasty",
+                    "Arm Lift",
+                    "Mommy Makeover"
+                ]
+            },
+            "skin": {
+                "title": "Skin",
+                "description": "Advanced laser treatments and skin care.",
+                "items": [
+                    "Laser Resurfacing",
+                    "Mole Removal",
+                    "Scar Revision",
+                    "Anti-aging Treatments"
+                ]
+            },
+            "men": {
+                "title": "Men",
+                "description": "Specialized procedures tailored for men.",
+                "items": [
+                    "Gynecomastia",
+                    "Face Rejuvenation",
+                    "Body Contouring"
+                ]
+            },
+            "combined": {
+                "title": "Combination Procedures",
+                "description": "Comprehensive results with combined treatments.",
+                "items": [
+                    "Mommy Makeover",
+                    "Facial Makeover",
+                    "Post Weight Loss"
+                ]
+            }
+        }
+    },
+    "contactSection": {
+        "title": "Contact Us",
+        "subtitle": "Start Your Journey",
+        "description": "Schedule a consultation with Dr. Benetatos to discuss your goals.",
+        "info": {
+            "addressLabel": "Address",
+            "phoneLabel": "Phone",
+            "emailLabel": "Email",
+            "addressValue": "123 Kifisias Avenue, Athens",
+            "phoneValue": "+30 210 1234567",
+            "emailValue": "info@benetatos.gr"
+        },
+        "form": {
+            "nameLabel": "Full Name",
+            "emailLabel": "Email",
+            "phoneLabel": "Phone",
+            "messageLabel": "Message",
+            "submitButton": "Send Message",
+            "successMessage": "Message sent successfully!",
+            "errorMessage": "Something went wrong."
+        }
+    },
+    "specializedServices": {
+        "title": "Specialized Services",
+        "description": "Unique treatments requiring high specialization and experience.",
+        "items": [
+            {
+                "title": "Deep Plane Facelift",
+                "description": "The most modern technique for natural and long-lasting results."
+            },
+            {
+                "title": "Autologous Fat Grafting",
+                "description": "Natural volume and radiance restoration for face and body."
+            },
+            {
+                "title": "Revision Rhinoplasty",
+                "description": "Correction of previous surgeries with precision and detail."
+            }
+        ]
+    },
+    "doctorBio": {
+        "title": "Dr. Konstantinos Benetatos",
+        "subtitle": "Plastic Surgeon",
+        "description": "With years of experience in Europe's leading centers, Dr. Benetatos has dedicated his career to perfection in plastic surgery. His philosophy is based on a personalized approach and achieving natural results that enhance confidence.",
+        "cta": "Read More"
+    },
+    "distinctions": {
+        "title": "Distinctions & Certifications",
+        "items": [
+            "HESPRAS",
+            "ISAPS",
+            "ASPS",
+            "EBOPRAS"
+        ]
+    },
+    "testimonials": {
+        "title": "Patient Stories",
+        "items": [
+            {
+                "name": "Maria K.",
+                "text": "The result exceeded all my expectations. The doctor was by my side every step of the way.",
+                "rating": 5
+            },
+            {
+                "name": "Helen P.",
+                "text": "Excellent professional and person. I feel more beautiful than ever.",
+                "rating": 5
+            },
+            {
+                "name": "George S.",
+                "text": "My experience at the clinic was flawless. The staff was very polite.",
+                "rating": 5
+            },
+            {
+                "name": "Anna D.",
+                "text": "Natural result and quick recovery. Thank you very much!",
+                "rating": 5
+            },
+            {
+                "name": "Sophia M.",
+                "text": "I trusted Dr. Benetatos and I was absolutely vindicated.",
+                "rating": 5
+            },
+            {
+                "name": "Christina L.",
+                "text": "High level of services and care.",
+                "rating": 5
+            }
+        ]
+    },
+    "allServices": {
+        "title": "Services",
+        "categories": [
+            {
+                "id": "face",
+                "label": "Face",
+                "subcategories": [
+                    {
+                        "id": "surgical",
+                        "label": "Surgical",
+                        "services": [
+                            {
+                                "id": "facelift",
+                                "title": "Facelift"
+                            },
+                            {
+                                "id": "blepharoplasty",
+                                "title": "Blepharoplasty"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "footer": {
+        "brandDescription": "Experience world-class cosmetic and reconstructive surgery in a state-of-the-art facility tailored for your comfort and privacy.",
+        "colTreatments": "Treatments",
+        "colClinic": "The Clinic",
+        "colContact": "Contact",
+        "copyright": "Benetatos Plastic Surgery. All rights reserved.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service",
+        "links": {
+            "treatments": [
+                {
+                    "name": "Face Lift"
+                },
+                {
+                    "name": "Breast Augmentation"
+                },
+                {
+                    "name": "Liposuction"
+                },
+                {
+                    "name": "Rhinoplasty"
+                }
+            ],
+            "clinic": [
+                {
+                    "name": "About Dr. Benetatos"
+                },
+                {
+                    "name": "Our Facility"
+                },
+                {
+                    "name": "Patient Reviews"
+                },
+                {
+                    "name": "Contact Us"
+                }
+            ]
+        },
+        "address": "123 Medical Avenue",
+        "city": "Athens, Greece 11528"
+    }
+}
